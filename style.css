@@ -1,0 +1,78 @@
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin: 0;
+  padding: 0;
+
+  /* 🔥 Fondo con imagen en toda la pantalla */
+  background: url("pago.jpg") no-repeat center center fixed;
+  background-size: cover;
+
+  /* 🔥 Centrar TODO vertical y horizontal */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* título arriba */
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 🔥 Título centrado */
+h1 {
+  margin-top: 40px;
+  font-size: 36px;
+  color: #3207f3; /* si quieres otro color, cámbialo */
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+/* 🔥 Cuadro del login */
+#login-box {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.25);
+  margin-top: 20px; /* separación del título */
+  text-align: center;
+}
+
+input, button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 90%;
+}
+
+button {
+  background: rgb(238, 45, 141);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 5px;
+}
+
+ul {
+  background: rgba(49, 173, 240, 0.9);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+li {
+  margin: 5px 0;
+  background: #e14ad5;
+  padding: 8px;
+  border-radius: 5px;
+}
+.btnEliminar {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  margin-left: 10px;
+  cursor: pointer;
+  float: right;
+}
+
+.btnEliminar:hover {
+  background: #cc0000;
+}
+
+

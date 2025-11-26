@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gastos App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+
+  <h1>Gastos App</h1>
+
+  <!-- Autenticación -->
+  <div id="auth">
+    <h2>Iniciar sesión</h2>
+    <input id="email" placeholder="Email">
+    <input id="pass" type="password" placeholder="Contraseña">
+    <button onclick="login()">Entrar</button>
+
+    <h3>Crear cuenta</h3>
+    <button onclick="register()">Registrarme</button>
+  </div>
+
+  <!-- App -->
+  <div id="app" style="display:none;">
+    <h2>Registrar gasto</h2>
+
+    <input id="monto" type="number" placeholder="Monto">
+    <input id="descripcion" placeholder="Descripción">
+    <input id="categoria" placeholder="Categoría (comida, viaje, etc.)">
+
+    <button onclick="agregarGasto()">Agregar gasto</button>
+
+    <h3>Historial de gastos</h3>
+    <ul id="lista"></ul>
+
+    <h3>Total gastado: $<span id="total">0</span></h3>
+
+    <button onclick="logout()">Cerrar sesión</button>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="db.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
